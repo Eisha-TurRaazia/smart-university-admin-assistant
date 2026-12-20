@@ -1,0 +1,6 @@
+{
+  "name": "Smart University Admin Assistant",
+  "description": "A unified university portal and conversational assistant for timetables, fee status, notices, exam reminders, advisor bookings, complaints, and campus policies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
